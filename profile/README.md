@@ -1,12 +1,12 @@
-# AqiNode
+# Aqinode
 
-**Building Now, Shaping What’s Next.**
+**Shaping What’s Next.**
 
 ---
 
 ## 🚀 Who We Are
 
-**AqiNode** is a technology company focused on building intelligent systems that scale.
+**Aqinode** is a technology company focused on building intelligent systems that scale.
 
 We don’t chase trends — we engineer what’s next.
 
@@ -45,4 +45,4 @@ Actively building. Rapidly evolving.
 
 ---
 
-> AqiNode — Building Now, Shaping What’s Next.
+> Aqinode — Shaping What’s Next.
